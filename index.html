@@ -19,13 +19,13 @@
   <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
-  <meta name="description" content="Sedam Müzik Merkezi — Avcılar'ın müzik okulu. Gitar, piyano, keman, bağlama, şan, ud, kanun, kaval, flüt ve klarnet birebir dersleri. Haftanın 7 günü 09:00–21:00. Saatlik oda kiralama.">
+  <meta name="description" content="Sedam Müzik Merkezi — Avcılar'ın müzik okulu. Gitar, piyano, keman, bağlama, şan, ud, kanun, kaval, flüt ve klarnet birebir dersleri. Haftanın 7 günü 09:00–21:00.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "MusicSchool",
     "name": "Sedam Müzik Merkezi",
-    "description": "Avcılar'ın müzik okulu. Gitar, piyano, keman, bağlama, şan, ud, kanun, kaval, flüt ve klarnet birebir dersleri. 5 yaşından yetişkinlere. Saatlik çalışma/prova odası kiralama.",
+    "description": "Avcılar'ın müzik okulu. Gitar, piyano, keman, bağlama, şan, ud, kanun, kaval, flüt ve klarnet birebir dersleri. 5 yaşından yetişkinlere.",
     "url": "https://sedammuzik.com",
     "telephone": "+905340164865",
     "address": {
@@ -61,8 +61,7 @@
       {"@type": "Question", "name": "Dersler grup mu, birebir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Tüm derslerimiz birebir (özel ders) olarak işlenir. Bir ders 50 dakikadır, aylık pakette 4 ders vardır."}},
       {"@type": "Question", "name": "Ders saatlerini nasıl belirliyoruz?", "acceptedAnswer": {"@type": "Answer", "text": "Merkezimiz haftanın 7 günü 09:00–21:00 arası açıktır. Ders saatini size uygun gün ve saate göre birlikte belirliyoruz."}},
       {"@type": "Question", "name": "Deneme dersi ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır, ilk deneme dersi ücretsizdir. Formu doldurmanız ya da WhatsApp'tan yazmanız yeterli."}},
-      {"@type": "Question", "name": "Enstrüman almam gerekiyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Enstrüman almadan önce deneme dersine gelmenizi öneririz. Hangi enstrümanı, hangi bütçeyle almanız gerektiği konusunda sizi yönlendiriyoruz."}},
-      {"@type": "Question", "name": "Çalışma odası kiralayabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Müzisyenler ve eğitmenler için saatlik oda kiralıyoruz; ücreti saatlik 350₺'dir. Uygun saatler için WhatsApp'tan yazabilirsiniz."}}
+      {"@type": "Question", "name": "Enstrüman almam gerekiyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Enstrüman almadan önce deneme dersine gelmenizi öneririz. Hangi enstrümanı, hangi bütçeyle almanız gerektiği konusunda sizi yönlendiriyoruz."}}
     ]
   }
   </script>
@@ -1234,40 +1233,6 @@
     .ders-mini:hover .ders-go { transform: translateX(4px); }
 
     /* ============================================================
-       ODA KİRALAMA
-    ============================================================ */
-    #kiralama { background: var(--cream); }
-    .kiralama-box {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 56px;
-      align-items: center;
-      border: 1px solid rgba(196,181,232,0.28);
-      border-radius: 14px;
-      padding: 56px;
-      background: rgba(196,181,232,0.05);
-    }
-    .kiralama-heading {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(42px, 4.5vw, 64px);
-      font-weight: 600;
-      line-height: 0.98;
-      color: var(--charcoal);
-    }
-    .kiralama-heading em { font-style: italic; font-weight: 300; color: var(--amber); }
-    .kiralama-text {
-      font-size: 17px;
-      font-weight: 300;
-      line-height: 1.7;
-      color: rgba(232,228,240,0.7);
-      margin-top: 22px;
-      max-width: 520px;
-    }
-    .kiralama-right { display: flex; flex-direction: column; gap: 22px; }
-    .kiralama-right .ders-price { margin-top: 0; }
-    .kiralama-right .ders-features { margin: 0; padding-top: 0; border-top: none; }
-
-    /* ============================================================
        RESİTAL GALERİSİ
     ============================================================ */
     #resital { background: var(--cream); }
@@ -1609,7 +1574,6 @@
       .iletisim-inner { grid-template-columns: 1fr; gap: 64px; }
 
       .dersler-extra { grid-template-columns: repeat(2, 1fr); }
-      .kiralama-box { grid-template-columns: 1fr; gap: 36px; padding: 40px 32px; }
       .sss-wrap { grid-template-columns: 1fr; gap: 40px; }
       .resital-header { flex-direction: column; align-items: flex-start; gap: 20px; }
       .resital-grid { grid-template-columns: repeat(2, 1fr); }
@@ -1644,7 +1608,6 @@
       .dersler-extra { gap: 10px; }
       .ders-mini { min-height: 130px; padding: 16px; }
       .ders-mini .ders-name { font-size: 24px; }
-      .kiralama-box { padding: 32px 22px; }
       .sss-item summary { font-size: 16px; }
       .sss-item p { padding-right: 0; }
       .resital-grid { gap: 10px; }
@@ -1667,7 +1630,6 @@
 
     <ul class="nav-links" role="list">
       <li><a href="#dersler">Dersler & Fiyatlar</a></li>
-      <li><a href="#kiralama">Oda Kiralama</a></li>
       <li><a href="#egitmenler">Eğitmenler</a></li>
       <li><a href="#sss">SSS</a></li>
       <li><a href="#iletisim">İletişim</a></li>
@@ -1684,7 +1646,6 @@
   <!-- Mobile Menu -->
   <div id="mobile-menu" role="dialog" aria-label="Mobil menü" aria-modal="true">
     <a href="#dersler" class="mobile-link" onclick="closeMenu()">Dersler & Fiyatlar</a>
-    <a href="#kiralama" class="mobile-link" onclick="closeMenu()">Oda Kiralama</a>
     <a href="#egitmenler" class="mobile-link" onclick="closeMenu()">Eğitmenler</a>
     <a href="#sss" class="mobile-link" onclick="closeMenu()">SSS</a>
     <a href="#iletisim" class="mobile-link" onclick="closeMenu()">İletişim</a>
@@ -1732,7 +1693,7 @@
           <aside class="ders-paket reveal">
             <p class="ders-paket-kicker">Aylık birebir ders paketi</p>
             <p class="ders-paket-for">Gitar · Piyano · Bağlama · Keman</p>
-            <p class="ders-price"><sup>₺</sup>5.500 <small>/ ay</small></p>
+            <p class="ders-price"><sup>₺</sup>7.500 <small>/ ay</small></p>
             <div class="ders-paket-chips">
               <span>4 ders</span>
               <span>50 dk./ders</span>
@@ -1827,32 +1788,6 @@
               </a>
             </div>
 
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         2b. ODA KİRALAMA
-    ============================================================ -->
-    <section id="kiralama" class="section-pad" aria-label="Oda Kiralama">
-      <div class="container">
-        <div class="kiralama-box reveal">
-          <div>
-            <span class="eyebrow">Müzisyenler &amp; Eğitmenler İçin</span>
-            <h2 class="kiralama-heading">Saatlik çalışma<br><em>odası kirala.</em></h2>
-            <p class="kiralama-text">Kendi öğrencinize ders vermek, prova yapmak ya da sadece rahatça çalışmak için Avcılar'da saatlik oda kiralayabilirsiniz. Uygun saatleri WhatsApp'tan sorun, yerinizi ayırtalım.</p>
-          </div>
-          <div class="kiralama-right">
-            <p class="ders-price"><sup>₺</sup>350 <small>/ saat</small></p>
-            <ul class="ders-features">
-              <li>Uygun Gün ve Saatler İçin Bize Sorun</li>
-              <li>Ders, Prova ve Bireysel Çalışma İçin</li>
-              <li>Merkezi Konum — Üniversite Mah., Avcılar</li>
-            </ul>
-            <a href="https://wa.me/905340164865?text=Merhaba%2C%20saatlik%20oda%20kiralama%20i%C3%A7in%20bilgi%20almak%20istiyorum."
-               target="_blank" rel="noopener noreferrer" class="ders-cta"
-               onclick="gtag('event', 'conversion', {'send_to': 'AW-11553345216/dsz5CPm6_qQcEMCdiIUr', 'value': 1.0, 'currency': 'TRY'})">WhatsApp'tan Saat Ayırt</a>
           </div>
         </div>
       </div>
@@ -2109,10 +2044,6 @@
               <summary>Enstrüman almam gerekiyor mu?</summary>
               <p>Enstrüman almadan önce deneme dersine gelmenizi öneririz. Hangi enstrümanı, hangi bütçeyle almanız gerektiği konusunda sizi yönlendiriyoruz.</p>
             </details>
-            <details class="sss-item">
-              <summary>Çalışma odası kiralayabilir miyim?</summary>
-              <p>Evet. Müzisyenler ve eğitmenler için saatlik oda kiralıyoruz; ücreti saatlik 350₺. Uygun gün ve saatler için WhatsApp'tan sorabilirsiniz. <a href="#kiralama">Detaylar ve rezervasyon →</a></p>
-            </details>
           </div>
         </div>
       </div>
@@ -2240,7 +2171,6 @@
                   <option value="ud">Ud</option>
                   <option value="kanun">Kanun</option>
                   <option value="kaval">Kaval</option>
-                  <option value="oda-kiralama">Oda kiralama</option>
                   <option value="diger">Diğer</option>
                 </select>
               </div>
@@ -2268,7 +2198,7 @@
                 <p><strong>KVKK Aydınlatma Metni</strong></p>
                 <p><strong>Veri sorumlusu:</strong> Sedam Müzik Merkezi — Üniversite Mah. Şht. Erdoğan Çabuk Sk. No:8/A, Avcılar / İstanbul.</p>
                 <p><strong>İşlenen veriler:</strong> Formda paylaştığınız ad-soyad, telefon, e-posta, enstrüman/seviye tercihi ve mesajınız.</p>
-                <p><strong>Amaç:</strong> Başvurunuza dönüş yapmak, deneme dersi ya da oda kiralama planlamak ve sorularınızı yanıtlamak. Verileriniz bu amaç dışında kullanılmaz, pazarlama listelerine eklenmez.</p>
+                <p><strong>Amaç:</strong> Başvurunuza dönüş yapmak, deneme dersi planlamak ve sorularınızı yanıtlamak. Verileriniz bu amaç dışında kullanılmaz, pazarlama listelerine eklenmez.</p>
                 <p><strong>Aktarım:</strong> Form içeriği, e-posta ile iletilmesi için form hizmeti sağlayıcımız Web3Forms aracılığıyla gönderilir. Reklamlarımızın etkinliğini ölçmek için e-posta ve telefon bilginiz, şifrelenmiş (karma) biçimde Google Ads'e iletilebilir. Bu hizmet sağlayıcıların sunucuları yurt dışında bulunabilir.</p>
                 <p><strong>Hukuki sebep:</strong> Talebinize dönüş yapılması (bir sözleşmenin kurulmasıyla doğrudan ilgili olması, KVKK m.5/2-c) ve yurt dışı aktarım için açık rızanız (KVKK m.9).</p>
                 <p><strong>Saklama:</strong> Başvuru bilgileri, talebiniz sonuçlandıktan sonra makul süre içinde silinir.</p>
