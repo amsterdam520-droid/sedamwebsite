@@ -58,7 +58,8 @@
     "mainEntity": [
       {"@type": "Question", "name": "Kaç yaşında müzik dersine başlanabilir?", "acceptedAnswer": {"@type": "Answer", "text": "Piyano ve kemana 5 yaşından itibaren başlanabilir; diğer enstrümanlar için uygun yaş ders kartlarında yazıyor. Yetişkinler için yaş sınırı yoktur."}},
       {"@type": "Question", "name": "Hiç bilmiyorum, sıfırdan başlayabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Öğrencilerimizin çoğu sıfırdan başlıyor. Eğitmenimiz ilk derste seviyenizi görür ve size özel bir program hazırlar."}},
-      {"@type": "Question", "name": "Dersler grup mu, birebir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Tüm derslerimiz birebir (özel ders) olarak işlenir. Bir ders 50 dakikadır, aylık pakette 4 ders vardır."}},
+      {"@type": "Question", "name": "Dersler grup mu, birebir mi?", "acceptedAnswer": {"@type": "Answer", "text": "İkisi de var. Aylık paketimiz birebir (özel ders) olarak işlenir: 50 dakikalık 4 ders. Arkadaşınız ya da kardeşinizle gelirseniz 2-3 kişilik grup dersi de açıyoruz; grup derslerinde indirim uygulanır, ücret için bize yazın."}},
+      {"@type": "Question", "name": "Kardeş indirimi var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, kardeşe %25 indirim uyguluyoruz. Ayrıntı için bize yazabilirsiniz."}},
       {"@type": "Question", "name": "Ders saatlerini nasıl belirliyoruz?", "acceptedAnswer": {"@type": "Answer", "text": "Merkezimiz haftanın 7 günü 09:00–21:00 arası açıktır. Ders saatini size uygun gün ve saate göre birlikte belirliyoruz."}},
       {"@type": "Question", "name": "Deneme dersi ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır, ilk deneme dersi ücretsizdir. Formu doldurmanız ya da WhatsApp'tan yazmanız yeterli."}},
       {"@type": "Question", "name": "Enstrüman almam gerekiyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Enstrüman almadan önce deneme dersine gelmenizi öneririz. Hangi enstrümanı, hangi bütçeyle almanız gerektiği konusunda sizi yönlendiriyoruz."}}
@@ -573,6 +574,25 @@
       left: 0;
       color: var(--amber);
       font-weight: 700;
+    }
+    .ders-firsat {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 28px;
+      padding: 18px 20px;
+      background: rgba(196,181,232,0.1);
+      border-radius: 6px;
+    }
+    .ders-firsat p {
+      font-size: 13px;
+      line-height: 1.5;
+      color: rgba(255,255,255,0.75);
+    }
+    .ders-firsat strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--amber);
     }
     .ders-cta {
       display: block;
@@ -1497,6 +1517,30 @@
     #whatsapp-btn svg { width: 28px; height: 28px; }
 
     /* ============================================================
+       CALL BUTTON (telefon ve tablet)
+    ============================================================ */
+    #ara-btn {
+      display: none;
+      position: fixed;
+      bottom: 28px;
+      left: 24px;
+      z-index: 198; /* mobil menünün (199) altında kalsın */
+      height: 56px;
+      padding: 0 24px 0 20px;
+      align-items: center;
+      gap: 10px;
+      background: var(--amber);
+      color: var(--deep);
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 4px 16px rgba(7, 5, 16, 0.45);
+    }
+    #ara-btn svg { width: 20px; height: 20px; }
+    #ara-btn:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+
+    /* ============================================================
        KEYFRAMES
     ============================================================ */
     @keyframes fadeUp {
@@ -1546,6 +1590,9 @@
       #nav.scrolled { padding: 14px 32px; }
       .nav-links, .nav-cta { display: none; }
       .nav-hamburger { display: flex; }
+      #ara-btn { display: flex; }
+      .scroll-indicator { bottom: 104px; } /* sabit butonların üstünde kalsın */
+      footer { padding-bottom: 112px; } /* sabit butonlar alt satırı örtmesin */
 
       .section-pad { padding: 88px 32px; }
 
@@ -1585,7 +1632,7 @@
     @media (max-width: 640px) {
       #nav { padding: 16px 24px; }
       .section-pad { padding: 72px 24px; }
-      footer { padding: 56px 24px 40px; }
+      footer { padding: 56px 24px 112px; }
 
       .ders-paket { padding: 32px 24px; }
       .ders-price { font-size: 68px; }
@@ -1700,12 +1747,16 @@
               <span>Birebir (özel ders)</span>
             </div>
             <ul class="ders-features">
-              <li>Tüm Dersler Birebir — Sadece Siz ve Eğitmeniniz</li>
+              <li>Birebir Ders — Sadece Siz ve Eğitmeniniz</li>
               <li>Ücretsiz Deneme Dersi</li>
               <li>Nota &amp; Materyal Dahil</li>
               <li>Haftanın 7 Günü, 09:00–21:00 Arası Ders Saati</li>
               <li>Merkezde Serbest Çalışma İmkânı</li>
             </ul>
+            <div class="ders-firsat">
+              <p><strong>Kardeşe %25 indirim</strong> Kardeşinizle gelin, ayrıntı için bize yazın.</p>
+              <p><strong>2-3 kişilik grup dersi</strong> Arkadaşınızla ya da kardeşinizle gelin, grup indiriminden yararlanın.</p>
+            </div>
             <a href="#iletisim" class="ders-cta">Ücretsiz Deneme Dersi Al</a>
             <p class="ders-paket-note">Flüt, klarnet, şan, ud, kanun ve kaval ücretleri eğitmene göre belirlenir; bilgi için bize ulaşın. <a href="#iletisim">Enstrüman satın alma için de bilgi alın →</a></p>
           </aside>
@@ -2030,7 +2081,11 @@
             </details>
             <details class="sss-item">
               <summary>Dersler grup mu, birebir mi?</summary>
-              <p>Tüm derslerimiz birebir (özel ders) olarak işlenir. Bir ders 50 dakikadır, aylık pakette 4 ders vardır.</p>
+              <p>İkisi de var. Aylık paketimiz birebir (özel ders) olarak işlenir: 50 dakikalık 4 ders. Arkadaşınız ya da kardeşinizle gelirseniz 2-3 kişilik grup dersi de açıyoruz; grup derslerinde indirim uygulanır, ücret için bize yazın.</p>
+            </details>
+            <details class="sss-item">
+              <summary>Kardeş indirimi var mı?</summary>
+              <p>Evet, kardeşe %25 indirim uyguluyoruz. Ayrıntı için bize yazabilirsiniz.</p>
             </details>
             <details class="sss-item">
               <summary>Ders saatlerini nasıl belirliyoruz?</summary>
@@ -2038,7 +2093,7 @@
             </details>
             <details class="sss-item">
               <summary>Deneme dersi ücretli mi?</summary>
-              <p>Hayır, ilk deneme dersi ücretsiz. <a href="#iletisim">Formu doldurmanız</a> ya da <a href="https://wa.me/905340164865" target="_blank" rel="noopener noreferrer">WhatsApp'tan yazmanız</a> yeterli.</p>
+              <p>Hayır, ilk deneme dersi ücretsiz. <a href="#iletisim">Formu doldurmanız</a> ya da <a href="https://wa.me/905340164865" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'conversion', {'send_to': 'AW-11553345216/dsz5CPm6_qQcEMCdiIUr', 'value': 1.0, 'currency': 'TRY'})">WhatsApp'tan yazmanız</a> yeterli.</p>
             </details>
             <details class="sss-item">
               <summary>Enstrüman almam gerekiyor mu?</summary>
@@ -2213,7 +2268,7 @@
                 Mesajınız alındı. En kısa sürede sizinle iletişime geçeceğiz.
               </div>
               <div class="form-error" id="form-error" role="alert">
-                Mesajınız şu anda gönderilemedi. Lütfen tekrar deneyin ya da bize doğrudan <a href="https://wa.me/905340164865" target="_blank" rel="noopener noreferrer">WhatsApp'tan</a> yazın / <a href="tel:+905340164865">+90 534 016 48 65</a> numarasını arayın.
+                Mesajınız şu anda gönderilemedi. Lütfen tekrar deneyin ya da bize doğrudan <a href="https://wa.me/905340164865" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'conversion', {'send_to': 'AW-11553345216/dsz5CPm6_qQcEMCdiIUr', 'value': 1.0, 'currency': 'TRY'})">WhatsApp'tan</a> yazın / <a href="tel:+905340164865" onclick="return gtag_report_conversion('tel:+905340164865')">+90 534 016 48 65</a> numarasını arayın.
               </div>
             </form>
           </div>
@@ -2241,7 +2296,7 @@
               <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
             </svg>
           </a>
-          <a href="https://wa.me/905340164865" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="WhatsApp">
+          <a href="https://wa.me/905340164865" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="WhatsApp" onclick="gtag('event', 'conversion', {'send_to': 'AW-11553345216/dsz5CPm6_qQcEMCdiIUr', 'value': 1.0, 'currency': 'TRY'})">
             <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
               <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.123 1.532 5.855L.073 23.927l6.254-1.641A11.935 11.935 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.659-.501-5.187-1.378l-.371-.22-3.851 1.01 1.027-3.747-.242-.385A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
             </svg>
@@ -2250,7 +2305,7 @@
       </div>
       <div class="footer-info">
         <span>Üniversite Mah. Şht. Erdoğan Çabuk Sk. No:8/A, Avcılar / İstanbul</span>
-        <a href="tel:+905340164865">+90 534 016 48 65</a>
+        <a href="tel:+905340164865" onclick="return gtag_report_conversion('tel:+905340164865')">+90 534 016 48 65</a>
         <span>Her gün 09:00 – 21:00</span>
       </div>
       <p class="footer-copy">© <span id="footer-year">2026</span> Sedam Müzik Merkezi · Avcılar, İstanbul</p>
@@ -2437,6 +2492,14 @@
     return false;
   }
   </script>
+
+  <!-- Sabit arama butonu (telefon ve tablet) -->
+  <a id="ara-btn" href="tel:+905340164865" onclick="return gtag_report_conversion('tel:+905340164865')">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/>
+    </svg>
+    Hemen Ara
+  </a>
 
   <!-- WhatsApp Floating Button -->
   <a id="whatsapp-btn"
